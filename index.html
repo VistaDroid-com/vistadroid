@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VistaDroid | متجر تطبيقات أندرويد الرسمي</title>
+<meta name="description" content="VistaDroid هو الموقع الرسمي لمتجر تطبيقات أندرويد ومثبّت VistaDroid. تعرّف على المشروع وروابطه الرسمية.">
+<link rel="canonical" href="https://vistadroid.com/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="VistaDroid | متجر تطبيقات أندرويد الرسمي">
+<meta property="og:description" content="الموقع الرسمي لـ VistaDroid: متجر تطبيقات أندرويد ومثبّت التطبيقات.">
+<meta property="og:url" content="https://vistadroid.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2563EB">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M 16 28 L 43 86 L 22 86 A 6 6 0 0 1 16 80 Z' fill='%232563EB'/%3E%3Cpath d='M 28 14 L 58 14 L 43 44 Z' fill='%232563EB'/%3E%3Cpath d='M 76.3 25.4 A 36 36 0 0 1 50 86 L 47 86 Z' fill='%232563EB'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --blue: #2563EB;
+    --blue-dark: #1D4ED8;
+    --text: #0F172A;
+    --muted: #475569;
+    --bg: #FFFFFF;
+    --soft: #F1F5F9;
+    --line: #E2E8F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #E2E8F0;
+      --muted: #94A3B8;
+      --bg: #0B1220;
+      --soft: #111B2E;
+      --line: #1E293B;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 17px;
+  }
+  a { color: var(--blue); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+  header.top {
+    border-bottom: 1px solid var(--line);
+    padding: 16px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 22px; }
+  .brand svg { width: 40px; height: 40px; flex: 0 0 auto; }
+  .brand .droid { color: var(--blue); }
+  .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  nav a { margin-inline-start: 18px; text-decoration: none; color: var(--muted); font-size: 15px; }
+
+  .hero { padding: 72px 0 56px; text-align: center; }
+  .hero .mark { width: 96px; height: 96px; margin: 0 auto 20px; display: block; }
+  .hero h1 { font-size: 40px; line-height: 1.3; margin: 0 0 14px; }
+  .hero h1 .droid { color: var(--blue); }
+  .hero p.lead { font-size: 19px; color: var(--muted); max-width: 680px; margin: 0 auto 28px; }
+  .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 12px 22px; border-radius: 12px;
+    text-decoration: none; font-weight: 700; border: 2px solid var(--blue);
+  }
+  .btn.primary { background: var(--blue); color: #fff; }
+  .btn.primary:hover { background: var(--blue-dark); border-color: var(--blue-dark); }
+  .btn.ghost { color: var(--blue); background: transparent; }
+
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  section h2 { font-size: 28px; margin: 0 0 12px; }
+  section p { margin: 0 0 12px; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 20px; }
+  .card { background: var(--soft); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .card h3 { margin: 0 0 8px; font-size: 19px; color: var(--blue); }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+
+  .notice {
+    border-inline-start: 4px solid var(--blue);
+    background: var(--soft);
+    padding: 18px 20px;
+    border-radius: 12px;
+  }
+  .notice strong { color: var(--blue); }
+
+  ul.links { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+  ul.links li a {
+    display: block; padding: 14px 18px; border: 1px solid var(--line);
+    border-radius: 12px; text-decoration: none; color: var(--text); background: var(--bg);
+  }
+  ul.links li a:hover { border-color: var(--blue); }
+  ul.links li small { display: block; color: var(--muted); font-size: 14px; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 15px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+  footer .brand { font-size: 18px; }
+  footer .brand svg { width: 28px; height: 28px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M 16 28 L 43 86 L 22 86 A 6 6 0 0 1 16 80 Z" fill="#2563EB"/>
+        <path d="M 28 14 L 58 14 L 43 44 Z" fill="#2563EB"/>
+        <path d="M 76.3 25.4 A 36 36 0 0 1 50 86 L 47 86 Z" fill="#2563EB"/>
+      </svg>
+      <span>Vista<span class="droid">Droid</span></span>
+    </a>
+    <nav>
+      <a href="#about">عن المشروع</a>
+      <a href="#products">منتجاتنا</a>
+      <a href="#official">الروابط الرسمية</a>
+      <a href="#contact">تواصل معنا</a>
+      <a href="en/" lang="en" hreflang="en" style="font-weight:700">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <svg class="mark" viewBox="0 0 100 100" aria-label="شعار VistaDroid">
+      <path d="M 16 28 L 43 86 L 22 86 A 6 6 0 0 1 16 80 Z" fill="#2563EB"/>
+      <path d="M 28 14 L 58 14 L 43 44 Z" fill="#2563EB"/>
+      <path d="M 76.3 25.4 A 36 36 0 0 1 50 86 L 47 86 Z" fill="#2563EB"/>
+    </svg>
+    <h1>مرحباً بك في <span class="droid">VistaDroid</span></h1>
+    <p class="lead">VistaDroid مشروع عربي لتطبيقات أندرويد، يضم متجراً لتصفح التطبيقات وتحميلها، ومثبّتاً يساعدك على تثبيت ملفات APK وXAPK وAPKM وAPKS بسهولة.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://vistadroid.com/">زيارة الموقع الرسمي</a>
+      <a class="btn ghost" href="#about">تعرّف على المشروع</a>
+    </div>
+  </div>
+
+  <section id="about" class="wrap">
+    <h2>عن المشروع</h2>
+    <p>VistaDroid مشروع مستقل يهدف إلى تقديم تجربة واضحة ومنظمة لتصفح تطبيقات أندرويد وتحميلها. نعرض معلومات كل تطبيق بشفافية، ونوضح صيغة الملف والإصدار ومصدره، ونعمل على أن يكون الموقع خالياً من التضليل.</p>
+    <p>يعمل فريقنا على تطوير الموقع وتطبيقاته مع التركيز على الوضوح وسهولة الاستخدام، وعلى دعم أكثر من لغة، منها العربية والإنجليزية والروسية والإسبانية.</p>
+    <div class="notice">
+      <p><strong>تنبيه مهم:</strong> VistaDroid هو الاسم الرسمي لهذا الموقع ومشروعه فقط، والنطاق الرسمي هو <strong>vistadroid.com</strong>. إذا وجدت نتائج أو مواقع أخرى تستخدم الاسم نفسه أو تقدم نفسها بوصفها "VistaDroid" دون أن تكون مرتبطة بهذا النطاق، فهي ليست جزءاً من مشروعنا ولا نتحمل مسؤوليتها.</p>
+    </div>
+  </section>
+
+  <section id="products" class="wrap">
+    <h2>منتجاتنا</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>متجر VistaDroid</h3>
+        <p>متجر لتصفح التطبيقات وتحميلها، مع معلومات واضحة عن كل تطبيق وإصداراته.</p>
+      </div>
+      <div class="card">
+        <h3>VistaDroid Installer</h3>
+        <p>مثبّت لملفات APK وXAPK وAPKM وAPKS وغيرها، يعمل على جهازك مباشرة، ويتحقق من توفر التحديثات.</p>
+      </div>
+      <div class="card">
+        <h3>الموقع الرسمي</h3>
+        <p>واجهة ويب لتصفح التطبيقات بعدة لغات، مع صفحات للخصوصية والشروط وإخلاء المسؤولية وسياسة حقوق النشر.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="official" class="wrap">
+    <h2>الروابط الرسمية</h2>
+    <p>هذه هي القنوات الرسمية الوحيدة لمشروع VistaDroid:</p>
+    <ul class="links">
+      <li><a href="https://vistadroid.com/"><strong>الموقع الرسمي</strong><small>vistadroid.com</small></a></li>
+      <li><a href="https://vistadroid.com/privacy-policy/"><strong>سياسة الخصوصية</strong><small>كيف نتعامل مع بياناتك</small></a></li>
+      <li><a href="https://vistadroid.com/terms-of-use/"><strong>شروط الاستخدام</strong><small>القواعد المنظمة لاستخدام الموقع</small></a></li>
+      <li><a href="https://vistadroid.com/disclaimer/"><strong>إخلاء المسؤولية</strong><small>حدود المحتوى والمسؤولية</small></a></li>
+      <li><a href="https://t.me/VistaDroid"><strong>قناة تيليغرام الرسمية</strong><small>t.me/VistaDroid</small></a></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="wrap">
+    <h2>تواصل معنا</h2>
+    <p>للاستفسارات العامة: <strong>info[@]vistadroid.com</strong></p>
+    <p>لطلبات حقوق النشر (DMCA): <strong>dmca[@]vistadroid.com</strong></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M 16 28 L 43 86 L 22 86 A 6 6 0 0 1 16 80 Z" fill="#2563EB"/>
+        <path d="M 28 14 L 58 14 L 43 44 Z" fill="#2563EB"/>
+        <path d="M 76.3 25.4 A 36 36 0 0 1 50 86 L 47 86 Z" fill="#2563EB"/>
+      </svg>
+      <span>Vista<span class="droid">Droid</span></span>
+    </a>
+    <span>© 2026 VistaDroid. جميع الحقوق محفوظة.</span>
+  </div>
+</footer>
+
+</body>
+</html>
